@@ -10,9 +10,13 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className="antialiased">
-      <body>
+      {/* body-তে flex, flex-col এবং min-h-screen যোগ করা হয়েছে */}
+      <body className="flex flex-col min-h-screen">
         <Header></Header>
-        <main className="h-[calc(100vh-117px)]">{children}</main>
+        {/* main-তে calc বাদ দিয়ে flex-1 এবং w-full ব্যবহার করা হয়েছে */}
+        <main className="flex-1 w-full max-w-7xl mx-auto my-12">
+          {children}
+        </main>
         <Footer></Footer>
       </body>
     </html>
