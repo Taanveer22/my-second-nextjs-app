@@ -10,7 +10,7 @@ const Header = () => {
         <Link href="/posts">Posts</Link>
       </li>
       <li>
-        <Link href="/contact">Contact</Link>
+        <Link href="/foods">Foods</Link>
       </li>
     </>
   );
